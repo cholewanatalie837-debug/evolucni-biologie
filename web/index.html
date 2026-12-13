@@ -225,14 +225,14 @@
       <!-- Časová osa -->
       <section id="casova-osa">
         <h2>Časová osa</h2>
-        <ul class="timeline timeline-vertical timeline-snap-icon timeline-mobile-compact mt-8">
+        <ul id="timeline" class="timeline timeline-vertical timeline-snap-icon timeline-mobile-compact mt-8">
           <li>
             <div class="timeline-middle">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
             </div>
             <div class="timeline-start mb-10 md:text-end">
               <time class="font-mono text-sm text-base-content/60">9 tis. př. n. l.</time>
-              <div class="text-lg font-bold">Asie</div>
+              <div class="slot-row text-lg font-bold"><span class="slot" data-answer="Asie">Asie</span></div>
               <p>Chov dojnic a domestikace koz</p>
             </div>
             <hr />
@@ -244,7 +244,7 @@
             </div>
             <div class="timeline-end mb-10">
               <time class="font-mono text-sm text-base-content/60">7 tis. př. n. l.</time>
-              <div class="text-lg font-bold">Anatolie</div>
+              <div class="slot-row text-lg font-bold"><span class="slot" data-answer="Anatolie">Anatolie</span></div>
               <p>Archeologické důkazy o konzumaci mléka</p>
             </div>
             <hr />
@@ -256,7 +256,7 @@
             </div>
             <div class="timeline-start mb-10 md:text-end">
               <time class="font-mono text-sm text-base-content/60">Neolit</time>
-              <div class="text-lg font-bold">Evropa</div>
+              <div class="slot-row text-lg font-bold"><span class="slot" data-answer="Evropa">Evropa</span></div>
               <p>Balkán, Britské ostrovy, severní Evropa</p>
             </div>
             <hr />
@@ -268,7 +268,7 @@
             </div>
             <div class="timeline-end mb-10">
               <time class="font-mono text-sm text-base-content/60">Raný neolit</time>
-              <div class="text-lg font-bold">Lidé bez LP</div>
+              <div class="slot-row text-lg font-bold"><span class="slot" data-answer="Lidé bez LP">Lidé bez LP</span></div>
               <p>Pravděpodobná selekce</p>
             </div>
             <hr />
@@ -280,7 +280,7 @@
             </div>
             <div class="timeline-start mb-10 md:text-end">
               <time class="font-mono text-sm text-base-content/60">4 tis. př. n. l.</time>
-              <div class="text-lg font-bold">Dánsko, Britské ostrovy, Irsko</div>
+              <div class="slot-row text-lg font-bold"><span class="slot" data-answer="Dánsko">Dánsko</span><span class="slot" data-answer="Britské ostrovy">Britské ostrovy</span><span class="slot" data-answer="Irsko">Irsko</span></div>
               <p>Rozvinuté mlékárenství</p>
             </div>
             <hr />
@@ -292,7 +292,7 @@
             </div>
             <div class="timeline-end mb-10">
               <time class="font-mono text-sm text-base-content/60">3 tis.</time>
-              <div class="text-lg font-bold">Finsko</div>
+              <div class="slot-row text-lg font-bold"><span class="slot" data-answer="Finsko">Finsko</span></div>
               <p>Hojné zpracovávání mléka společně s keramikou</p>
             </div>
             <hr />
@@ -304,7 +304,7 @@
             </div>
             <div class="timeline-start mb-10 md:text-end">
               <time class="font-mono text-sm text-base-content/60">Doba bronzová a železná</time>
-              <div class="text-lg font-bold">Znatelné frekvence LP</div>
+              <div class="slot-row text-lg font-bold"><span class="slot" data-answer="Znatelné frekvence LP">Znatelné frekvence LP</span></div>
               <p>DNA (aDNA) důkazy</p>
             </div>
             <hr />
@@ -316,11 +316,20 @@
             </div>
             <div class="timeline-end mb-10">
               <time class="font-mono text-sm text-base-content/60">Současnost</time>
-              <div class="text-lg font-bold">Evropa</div>
+              <div class="slot-row text-lg font-bold"><span class="slot" data-answer="Evropa">Evropa</span></div>
               <p>Hlavní alela způsobující LP má v moderní Evropě vysoce strukturovanou geografickou distribuci – vliv na selekci</p>
             </div>
           </li>
         </ul>
+
+        <div id="timeline-game" class="timeline-game" hidden>
+          <p class="mb-3 text-sm text-base-content/70">Přetáhněte pojmy myší na správné místo časové osy. Můžete také pojem vybrat kliknutím a potom kliknout na prázdné místo.</p>
+          <div id="term-pool" class="flex flex-wrap gap-2" aria-label="Pojmy k umístění"></div>
+          <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+            <span id="game-status" class="text-sm font-medium" aria-live="polite"></span>
+            <button id="game-reset" type="button" class="btn btn-ghost btn-sm">Začít znovu</button>
+          </div>
+        </div>
       </section>
 
       <!-- Jak se změnila moje představa -->
