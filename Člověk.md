@@ -6,7 +6,7 @@ Jak se postupem času měnila schopnost trávit laktózu, souvisí s chovem hos
 
 ## Představa
 
-Neolitická revoluce nevznikla na celám světě současně, ale postupně se rozšiřovala, s tím souvisí i postupný chov hospodářských zvířat a využívání jejich mléčných výrobků. Rozdíl v trávení laktózy mohla mít i kultura nebo náboženství.
+Neolitická revoluce nevznikla na celém světě současně, ale postupně se rozšiřovala, s tím souvisí i postupný chov hospodářských zvířat a využívání jejich mléčných výrobků. Rozdíl v trávení laktózy mohla mít i kultura nebo náboženství.
 
 ## Vlastní pozorování
 
@@ -85,7 +85,7 @@ V souladu se selektivním tlakem za posledních 7 000 let je genotypizace v ob
 * LP =laktázová perzistence
 * LIP = laktázová střední perzistenci
 * LNP = laktázová nonperzistence
-* Fenotypy byly srovnány pomocí LTT testu podle vzestupu glukózy v krvi po strávení 50 g laktózy: perzistence laktázy, 41,7 mM; LIP, mezi 1,1 mM a 1,7 mM; LNP, 01,1 mM (Tishkoff et al., 2007)
+* Fenotypy byly srovnány pomocí LTT testu podle vzestupu glukózy v krvi po strávení 50 g laktózy: perzistence laktázy (Tishkoff et al., 2007)
 
 ### Metodologie
 

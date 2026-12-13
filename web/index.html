@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Člověk, mléko a evoluce</title>
+  <meta name="description" content="Jak se postupem času měnila schopnost trávit laktózu a jak souvisí s chovem hospodářských zvířat." />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <div class="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)]">
+
+    <!-- Navigace: nahoře na mobilu, po straně na desktopu -->
+    <aside class="sticky top-0 z-30 border-b border-base-300 bg-base-200 lg:h-screen lg:overflow-y-auto lg:border-r lg:border-b-0">
+      <nav aria-label="Obsah článku">
+        <p class="hidden px-6 pt-8 pb-2 text-xs font-semibold uppercase tracking-wider text-base-content/60 lg:block">Obsah</p>
+        <ul id="toc" class="menu menu-sm menu-horizontal w-full flex-nowrap overflow-x-auto whitespace-nowrap lg:menu-md lg:menu-vertical lg:px-3 lg:whitespace-normal">
+          <li><a href="#evolucni-otazka">Evoluční otázka</a></li>
+          <li><a href="#predstava">Představa</a></li>
+          <li><a href="#vlastni-pozorovani">Vlastní pozorování</a></li>
+          <li><a href="#evolucni-mechanismy">Evoluční mechanismy</a></li>
+          <li><a href="#vedecke-hypotezy">Vědecké hypotézy</a></li>
+          <li><a href="#interpretace">Interpretace výsledků původní studie</a></li>
+          <li><a href="#propojeni">Propojení s evolucí člověka</a></li>
+          <li><a href="#casova-osa">Časová osa</a></li>
+          <li><a href="#zmena-predstavy">Jak se změnila moje představa</a></li>
+          <li><a href="#literatura">Literatura</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="article mx-auto w-full max-w-3xl px-4 py-10 sm:px-8 lg:py-16">
+
+      <header id="top" class="mb-12">
+        <p class="mb-2 text-sm font-semibold uppercase tracking-wider text-base-content/60">Evoluční biologie</p>
+        <h1 class="text-4xl font-extrabold leading-tight sm:text-5xl">Člověk, mléko a evoluce</h1>
+      </header>
+
+      <!-- Evoluční otázka -->
+      <section id="evolucni-otazka">
+        <h2>Evoluční otázka</h2>
+        <div class="rounded-box border-l-4 border-primary bg-base-200 p-6">
+          <p class="text-xl font-medium leading-snug">Jak se postupem času měnila schopnost trávit laktózu, souvisí s chovem hospodářských zvířat?</p>
+        </div>
+      </section>
+
+      <!-- Představa -->
+      <section id="predstava">
+        <h2>Představa</h2>
+        <p>Neolitická revoluce nevznikla na celém světě současně, ale postupně se rozšiřovala, s tím souvisí i postupný chov hospodářských zvířat a využívání jejich mléčných výrobků. Rozdíl v trávení laktózy mohla mít i kultura nebo náboženství.</p>
+      </section>
+
+      <!-- Vlastní pozorování -->
+      <section id="vlastni-pozorovani">
+        <h2>Vlastní pozorování</h2>
+
+        <div class="mb-6 flex flex-wrap gap-2">
+          <span class="badge badge-outline">Datum: 1. a 9. 12. 2026</span>
+          <span class="badge badge-outline">Místo: prodejna Tesco, domácnost</span>
+        </div>
+
+        <h3>Předpoklad</h3>
+        <p>Největší podíl laktózy bude mít polotučné mléko, nejméně jogurt Hollandia bez laktózy. Při výrobě jogurtu i sýrů dochází ke kvašení, fermentující bakterie konzumují sacharidy z mléka – laktózu, tudíž mají nižší podíl.</p>
+
+        <figure class="my-8">
+          <div class="overflow-x-auto rounded-box border border-base-300">
+            <table class="table table-zebra">
+              <thead>
+                <tr>
+                  <th>Výrobek</th>
+                  <th>Způsob zpracování</th>
+                  <th>Obsah laktózy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="font-medium">Mléko polotučné 1,5%</td>
+                  <td>Tepelně ošetřeno UHT zářením<br />Homogenizované</td>
+                  <td class="whitespace-nowrap">4,7 % <span class="text-base-content/70">(<a class="link cite" href="#ref-laktazan">LAKTAZAN, b.d.</a>)</span></td>
+                </tr>
+                <tr>
+                  <td class="font-medium">Jihočeský Eidam 20 % tuku</td>
+                  <td>Standardizace mléka a sýření → zpracování sýřeniny na výrobníku → napouštění sýrového zrna do forem → lisování → solení → zrání za řízených podmínek <span class="text-base-content/70">(<a class="link cite" href="#ref-cechovni-normy">České cechovní normy, 2024</a>)</span></td>
+                  <td class="whitespace-nowrap">&lt;0,05 g/100 g</td>
+                </tr>
+                <tr>
+                  <td class="font-medium">Bílý jogurt bez laktózy krémový Hollandia</td>
+                  <td>Kvašení pomocí bakteriální kultury</td>
+                  <td class="whitespace-nowrap">&lt; 0,01 %</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption class="mt-2 text-sm text-base-content/70">Tabulka 1: Mléčné výrobky</figcaption>
+        </figure>
+
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <figure class="card card-border bg-base-100">
+            <div class="flex h-64 items-center justify-center rounded-t-box bg-base-200 p-4">
+              <img src="images/mleko-polotucne.jpg" alt="Krabice polotučného mléka 1,5 %" width="332" height="443" loading="lazy" class="max-h-full w-auto object-contain" />
+            </div>
+            <figcaption class="card-body p-4 text-sm">Obrázek 1: Mléko polotučné 1,5%</figcaption>
+          </figure>
+          <figure class="card card-border bg-base-100">
+            <div class="flex h-64 items-center justify-center rounded-t-box bg-base-200 p-4">
+              <img src="images/jihocesky-eidam.jpg" alt="Balení sýra Jihočeský Eidam 20 % tuku" width="283" height="446" loading="lazy" class="max-h-full w-auto object-contain" />
+            </div>
+            <figcaption class="card-body p-4 text-sm">Obrázek 2: Jihočeský Eidam 20 % tuku</figcaption>
+          </figure>
+          <figure class="card card-border bg-base-100">
+            <div class="flex h-64 items-center justify-center rounded-t-box bg-base-200 p-4">
+              <img src="images/jogurt-hollandia.jpg" alt="Kelímek bílého jogurtu bez laktózy Hollandia" width="305" height="447" loading="lazy" class="max-h-full w-auto object-contain" />
+            </div>
+            <figcaption class="card-body p-4 text-sm">Obrázek 3: Bílý jogurt bez laktózy krémový Hollandia</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Evoluční mechanismy -->
+      <section id="evolucni-mechanismy">
+        <h2>Evoluční mechanismy</h2>
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+          <article class="card card-border bg-base-100">
+            <div class="card-body">
+              <h3 class="card-title"><span class="badge badge-neutral">1</span> Selekce</h3>
+              <p>LP byla v raném neolitu střední Evropy vzácná nebo chyběla. Při experimentech došli vědci k závěrům, že se rychle zvýšil nárůst frekvencí, což nemohl zapříčinit jen genetický drift, ale přítomna musela být i selekce. Selekci doprovázejí tři hypotézy o asimilaci vápníku, aridním prostředí a koevoluci genů a kultury (<a class="link cite" href="#ref-leonardi">Leonardi et al., 2012</a>).</p>
+            </div>
+          </article>
+          <article class="card card-border bg-base-100">
+            <div class="card-body">
+              <h3 class="card-title"><span class="badge badge-neutral">2</span> Genový tok</h3>
+              <p>Mezi chovateli dojnic a nemlékárnami a mezi sousedními farmami došlo k vysoké odvozené míře intradermických a interdermických toků genů, to vede k narušení dalšího demografického stopování nepropojených genomických oblastí.</p>
+              <p>Po expanzi zemědělství před 9 000 až 5 500 lety do severozápadních částí Evropy se zvýšila migrační aktivita související s interdemickým tokem genů a sporadickou jednosměrnou migrací. Tím by šly vysvětlit vychýlené hodnoty frekvencí alely 13 910*T (<a class="link cite" href="#ref-itan">Itan et al., 2009</a>).</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Vědecké hypotézy -->
+      <section id="vedecke-hypotezy">
+        <h2>Vědecké hypotézy</h2>
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+          <article class="card card-border bg-base-100">
+            <div class="card-body">
+              <h3 class="card-title"><span class="badge badge-neutral">1</span> Koevoluce genové kultury</h3>
+              <p>Alely spojené s LP mohly být pozitivně vybrány v populacích dojnic = kulturně-historická hypotéza.</p>
+              <p>Model variace by mohl být výsledkem pozitivního výběru na perzistentních jedincích, kteří by měli přístup k mléčným výrobkům</p>
+              <p><strong>Důkaz:</strong> archeologické a paleogenetické údaje, první důkazy o mlékárenské praxi pocházejí z raného neolitu (<a class="link cite" href="#ref-leonardi">Leonardi et al., 2012</a>).</p>
+            </div>
+          </article>
+          <article class="card card-border bg-base-100">
+            <div class="card-body">
+              <h3 class="card-title"><span class="badge badge-neutral">2</span> Adaptace na aridní prostředí</h3>
+              <p>LP by poskytlo velkou výhodu v suchých prostředích tím, že by poskytovalo dobrý zdroj nekontaminované tekutiny, zatímco symptomy špatného trávení, by jedincům způsobovaly velké problémy či smrt (Cook, 1978; Cook &amp; al-Torki, 1975, podle <a class="link cite" href="#ref-leonardi">Leonardi et al., 2012</a>)</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-6 rounded-box bg-base-200 p-6">
+          <h3 class="mb-3">Porovnání</h3>
+          <p>Hypotézy se nevylučují, dají se propojit a mají společné předpoklady. Dle autorů je vývoj LP je silně spojen s přítomností pastevectví a pastevectví je vždy přijato před získáním schopnosti trávit mléko.</p>
+        </div>
+      </section>
+
+      <!-- Interpretace výsledků původní studie -->
+      <section id="interpretace">
+        <h2>Interpretace výsledků původní studie</h2>
+        <p>Jednonukleotidový polymofismus v genu kódujícím laktázu (C/T-13910) souvisí u Evropanů se schopností trávit mléčnou laktózu v dospělosti. Genetický původ perzistence laktázy u Afričanů byl neznámý. Data poskytují výrazný příklad konvergentní evoluce v důsledku silného selektivního tlaku vyplývajícího ze sdílených kulturních rysů – domestikace zvířat a konzumace mléka dospělých (<a class="link cite" href="#ref-tishkoff">Tishkoff et al., 2007, s. 31</a>).</p>
+
+        <h3>Data</h3>
+        <p>V souladu se selektivním tlakem za posledních 7 000 let je genotypizace v oblasti 3 Mb (Mb = jednotka délky párových bází), které prokázala homozygotnost haplotypu přesahující 42,0 Mb na chromozomech nesoucích C-14010 (C-14010 = varianta alely). V důsledku silného selektivního tlaku došlo k výrazné konvergentní evoluci. Selektivní tlak vyplývá z sdílených kulturních rysů – domestikace zvířat a konzumace mléka dospělých (<a class="link cite" href="#ref-tishkoff">Tishkoff et al., 2007, s. 31</a>).</p>
+
+        <figure class="my-8">
+          <a href="images/graf-1-mapa-fenotypu.png" target="_blank" rel="noopener" class="block overflow-hidden rounded-box border border-base-300 bg-white" title="Otevřít graf v plné velikosti">
+            <img src="images/graf-1-mapa-fenotypu.png" alt="Mapa Afriky a Blízkého východu s koláčovými grafy proporcí fenotypů a genotypů laktázové perzistence v jednotlivých populacích" width="800" height="464" loading="lazy" class="h-auto w-full" />
+          </a>
+          <figcaption class="mt-2 text-sm italic text-base-content/70">Graf 1: Mapa proporcí fenotypu a genotypu pro každou skupinu populace ze studie</figcaption>
+        </figure>
+
+        <ul>
+          <li>Koláčové grafy jsou v přibližné zeměpisné poloze vybraných jedinců a představující podíl každého fenotypu podle zeměpisné oblasti.</li>
+          <li>Podíl genotypů sloučenin pro G/C-13907, T/G-13915 a C/G-14010 v každé oblasti</li>
+          <li><abbr title="laktázová perzistence">LP</abbr> =laktázová perzistence</li>
+          <li><abbr title="laktázová střední perzistence">LIP</abbr> = laktázová střední perzistenci</li>
+          <li><abbr title="laktázová nonperzistence">LNP</abbr> = laktázová nonperzistence</li>
+          <li>Fenotypy byly srovnány pomocí LTT testu podle vzestupu glukózy v krvi po strávení 50 g laktózy: perzistence laktázy (<a class="link cite" href="#ref-tishkoff">Tishkoff et al., 2007</a>)</li>
+        </ul>
+
+        <h3>Metodologie</h3>
+        <ol>
+          <li>Odebraly se vzorky DNA lidem v určitých provinciích v Tanzanii, Keni, a Súdánu</li>
+          <li>Fenotypový test – LTT měří zvýšení hladiny glukózy v krvi po konzumaci 50 g laktózy (odpovídá 1–2 l kravského mléka). Hladiny glukózy v krvi byly získány 20, 40 a 60 minut po konzumaci laktózy rozpuštěné ve 250 ml vody. Pro klasifikaci jedinců se použili následující definice: jedinec se vzestupem 41,7 mM byl klasifikován jako „perzistentní na laktázu“; jeden se vzestupem o 1,1 mM byl klasifikován jako „neperzistentní k laktáze“ a jeden se vzestupem o 1,1–1,7 mM byl považován za nejednoznačný a klasifikován jako „středně perzistentní k laktáze“.</li>
+          <li>Sekvenční analýza</li>
+          <li>SNP genotypizace - SNP vybrány tak, aby reprezentovaly velkou oblast na určitém chromozomu. Byly zahrnuty také SNP, u kterých se dříve ukázalo, že jsou spojeny s perzistencí laktázy u Evropanů (C/T-13910 a G/A-22018), nebo které se zdály být spojeny s perzistencí laktázy na základě počátečního resekvenačního screeningu.</li>
+          <li>Asociační testy genotyp-fenotyp – určil se asociaci genotyp-fenotyp pro data seskupená do klasifikace laktáza-perzistentní.</li>
+          <li>Metaanalýza výsledků asociačních testů v jednotlivých geograficko-lingvistických populacích.</li>
+          <li>Jednofaktorová ANOVA – byla použita k testování signifikantního rozdílu ve fenotypech mezi dvěma běžnými haplotypy a všemi ostatními haplotypy.</li>
+          <li>Plochy homozygotnosti – pro vizualizaci rozsahu homozygotnosti na chromozomech s alelami spojenými s perzistencí laktázy</li>
+          <li>Výpočet iHS skóre</li>
+          <li>Odhad intenzity výběru a stáří (<a class="link cite" href="#ref-tishkoff">Tishkoff et al., 2007, s. 38-39</a>).</li>
+        </ol>
+
+        <div class="mt-8 rounded-box border border-base-300 p-6">
+          <h3 class="mb-3">Limity studie</h3>
+          <p>Kvůli způsobu, jakým byly zjištěny SNP, se alelové frekvenční spektrum odchyluje od očekávání pro data sekvence DNA. Pozorovaná data se navíc liší v hustotě SNP.</p>
+          <p>LTT test je méně spolehlivý než stanovení aktivity enzymu laktázy přímo střevní biopsií s mírou falešně negativních výsledků až o 23–30 %.</p>
+          <p>Přestože existují přesnější testy, nebyly ve vzdálených lokalitách Afriky proveditelné.</p>
+          <p>Nebylo možné zajistit, aby účastníci před podáním testu nejedli alespoň 8 hodin, jak je doporučeno v klinických podmínkách, ačkoli většina účastníků uvedla, že nejedli alespoň několik hodin před testováním. (<a class="link cite" href="#ref-tishkoff">Tishkoff et al., 2007, s. 39</a>)</p>
+        </div>
+      </section>
+
+      <!-- Propojení s evolucí člověka -->
+      <section id="propojeni">
+        <h2>Propojení s evolucí člověka</h2>
+        <p>Od doby neolitu se se rozšířila spotřeba mléka. V Británií byl genotyp LP jen slabě spojen se spotřebou mléka a nevykazoval větší fitness. V době hladomoru nebo vyšší expozici patogenů byla konzumace mléka nevýhodné pro jedince bez LP.</p>
+        <p>Dojnice se chovaly a kozy se domestikovaly již 9. tisíciletí let př. n. l., nejstarší důkazy o mlékárenství sahají do 7. tisíciletí př. n. l. do Anatolie. Postupně se mlékárenství a chov dojnic rozšiřovalo i do Britských ostrovů, na Balkán a do severní Evropy.</p>
+        <p>Starověké údaje o DNA (aDNA) naznačují, že většina raně neolitičtí lidé byli laktázově non-perzistentní a že LP dosahovaly znatelných frekvencí pouze v době bronzové a železná.</p>
+        <p>Taková trajektorie frekvence alel ukazuje na silnou selekci upřednostňující LP a je v souladu se selekcí začínající v období raného neolitu.</p>
+        <p>Hlavní euroasijská alela způsobující LP má v moderní Evropě vysoce nezanedbatelný vliv na selekci (<a class="link cite" href="#ref-evershed">Evershed et al., 2022</a>)</p>
+        <p>Dle historických pramenů pila mléko jen bohatá elita. Tím se zesílil přirozený výběr (<a class="link cite" href="#ref-leonardi">Leonardi et al., 2012</a>).</p>
+      </section>
+
+      <!-- Časová osa -->
+      <section id="casova-osa">
+        <h2>Časová osa</h2>
+        <ul class="timeline timeline-vertical timeline-snap-icon timeline-mobile-compact mt-8">
+          <li>
+            <div class="timeline-middle">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
+            </div>
+            <div class="timeline-start mb-10 md:text-end">
+              <time class="font-mono text-sm text-base-content/60">9 tis. př. n. l.</time>
+              <div class="text-lg font-bold">Asie</div>
+              <p>Chov dojnic a domestikace koz</p>
+            </div>
+            <hr />
+          </li>
+          <li>
+            <hr />
+            <div class="timeline-middle">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
+            </div>
+            <div class="timeline-end mb-10">
+              <time class="font-mono text-sm text-base-content/60">7 tis. př. n. l.</time>
+              <div class="text-lg font-bold">Anatolie</div>
+              <p>Archeologické důkazy o konzumaci mléka</p>
+            </div>
+            <hr />
+          </li>
+          <li>
+            <hr />
+            <div class="timeline-middle">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
+            </div>
+            <div class="timeline-start mb-10 md:text-end">
+              <time class="font-mono text-sm text-base-content/60">Neolit</time>
+              <div class="text-lg font-bold">Evropa</div>
+              <p>Balkán, Britské ostrovy, severní Evropa</p>
+            </div>
+            <hr />
+          </li>
+          <li>
+            <hr />
+            <div class="timeline-middle">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
+            </div>
+            <div class="timeline-end mb-10">
+              <time class="font-mono text-sm text-base-content/60">Raný neolit</time>
+              <div class="text-lg font-bold">Lidé bez LP</div>
+              <p>Pravděpodobná selekce</p>
+            </div>
+            <hr />
+          </li>
+          <li>
+            <hr />
+            <div class="timeline-middle">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
+            </div>
+            <div class="timeline-start mb-10 md:text-end">
+              <time class="font-mono text-sm text-base-content/60">4 tis. př. n. l.</time>
+              <div class="text-lg font-bold">Dánsko, Britské ostrovy, Irsko</div>
+              <p>Rozvinuté mlékárenství</p>
+            </div>
+            <hr />
+          </li>
+          <li>
+            <hr />
+            <div class="timeline-middle">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
+            </div>
+            <div class="timeline-end mb-10">
+              <time class="font-mono text-sm text-base-content/60">3 tis.</time>
+              <div class="text-lg font-bold">Finsko</div>
+              <p>Hojné zpracovávání mléka společně s keramikou</p>
+            </div>
+            <hr />
+          </li>
+          <li>
+            <hr />
+            <div class="timeline-middle">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
+            </div>
+            <div class="timeline-start mb-10 md:text-end">
+              <time class="font-mono text-sm text-base-content/60">Doba bronzová a železná</time>
+              <div class="text-lg font-bold">Znatelné frekvence LP</div>
+              <p>DNA (aDNA) důkazy</p>
+            </div>
+            <hr />
+          </li>
+          <li>
+            <hr />
+            <div class="timeline-middle">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-primary" aria-hidden="true"><circle cx="10" cy="10" r="7" /></svg>
+            </div>
+            <div class="timeline-end mb-10">
+              <time class="font-mono text-sm text-base-content/60">Současnost</time>
+              <div class="text-lg font-bold">Evropa</div>
+              <p>Hlavní alela způsobující LP má v moderní Evropě vysoce strukturovanou geografickou distribuci – vliv na selekci</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Jak se změnila moje představa -->
+      <section id="zmena-predstavy">
+        <h2>Jak se změnila moje představa</h2>
+        <blockquote class="rounded-box bg-base-200 p-6 text-lg leading-relaxed">
+          Moje představa se výrazně od závěrů nelišila. Při zpracovávání úkolu jsem si uvědomila, jak jsou evoluční mechanismy složité a propojené.
+        </blockquote>
+      </section>
+
+      <!-- Literatura -->
+      <section id="literatura" class="references">
+        <h2>Literatura</h2>
+        <p id="ref-cechovni-normy">České cechovní normy. (2024, 29. dubna). <em>Jihočeský Eidam 20 %</em> (č. cechovní normy 2015-12-22-0019). Staženo 13. prosince 2026, z <a class="link break-words" href="https://www.cechovninormy.cz/index.php/vyrobky/4280-jihocesky-eidam-20" target="_blank" rel="noopener">https://www.cechovninormy.cz/index.php/vyrobky/4280-jihocesky-eidam-20</a></p>
+        <p id="ref-laktazan">LAKTAZAN. (b.d.). <em>Které potraviny obsahují nejvíce laktózy?</em> Staženo 13. prosince 2026, z <a class="link break-words" href="https://www.laktazan.cz/c20/ktere-potraviny-obsahuji-nejvice-laktozy" target="_blank" rel="noopener">https://www.laktazan.cz/c20/ktere-potraviny-obsahuji-nejvice-laktozy</a></p>
+
+        <h3>Původní studie</h3>
+        <p id="ref-evershed">Evershed, R. P., Davey-Smith, G., Roffet-Salque, M., Timpson, A., Diekmann, Y., Lyon, M. S., Cramp, L. J. E., Casanova, E., Smyth, J., Whelton, H. L., Dunne, J., Brychova, V., Šoberl, L., Gerbault, P., Gillis, R. E., Heyd, V., Johnson, E., Kendall, I., Manning, K., … Thomas, M. G. (2022). Dairying, diseases and the evolution of lactase persistence in Europe. <em>Nature, 608</em>(7922), 336–345. <a class="link break-words" href="https://doi.org/10.1038/s41586-022-05010-7" target="_blank" rel="noopener">https://doi.org/10.1038/s41586-022-05010-7</a></p>
+        <p id="ref-itan">Itan, Y., Powell, A., Beaumont, M. A., Burger, J., &amp; Thomas, M. G. (2009). The origins of lactase persistence in Europe. <em>PLoS Computational Biology, 5</em>(8), Article e1000491. <a class="link break-words" href="https://doi.org/10.1371/journal.pcbi.1000491" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pcbi.1000491</a></p>
+        <p id="ref-tishkoff">Tishkoff, S. A., Reed, F. A., Ranciaro, A., Voight, B. F., Babbitt, C. C., Silverman, J. S., Powell, K., Mortensen, H. M., Hirbo, J. B., Osman, M., Ibrahim, M., Omar, S. A., Lema, G., Nyambo, T. B., Ghori, J., Bumpstead, S., Pritchard, J. K., Wray, G. A., &amp; Deloukas, P. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. <em>Nature Genetics, 39</em>(1), 31–40. <a class="link break-words" href="https://doi.org/10.1038/ng1946" target="_blank" rel="noopener">https://doi.org/10.1038/ng1946</a></p>
+
+        <h3>Přehledová studie</h3>
+        <p id="ref-leonardi">Leonardi, M., Gerbault, P., Thomas, M. G., &amp; Burger, J. (2012). The evolution of lactase persistence in Europe: A synthesis of archaeological and genetic evidence. <em>International Dairy Journal, 22</em>(2), 88–97.</p>
+      </section>
+
+      <footer class="mt-16 border-t border-base-300 pt-6 text-sm text-base-content/60">
+        <a href="#top" class="link link-hover">Zpět nahoru ↑</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

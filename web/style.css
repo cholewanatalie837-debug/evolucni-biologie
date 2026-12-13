@@ -1,0 +1,118 @@
+/* Doplňkové styly k daisyUI + Tailwind CSS.
+   Vrstva "base" je pod vrstvou utilit, takže třídy Tailwindu v HTML mají přednost. */
+
+@layer base {
+  html {
+    scroll-padding-top: 4rem; /* výška horní navigace na mobilu */
+  }
+
+  @media (min-width: 64rem) {
+    html {
+      scroll-padding-top: 2rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  /* Typografie článku */
+  .article section {
+    margin-bottom: 4rem;
+  }
+
+  .article h2 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 1.25rem;
+  }
+
+  .article h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .article section > h3 {
+    margin: 2.5rem 0 1rem;
+  }
+
+  .article p {
+    line-height: 1.75;
+    margin-bottom: 1rem;
+  }
+
+  .article p:last-child {
+    margin-bottom: 0;
+  }
+
+  .article .card-body p {
+    margin-bottom: 0;
+  }
+
+  .article section > ul:not(.timeline),
+  .article section > ol {
+    padding-left: 1.5rem;
+    line-height: 1.75;
+  }
+
+  .article section > ul:not(.timeline) {
+    list-style: disc;
+  }
+
+  .article section > ol {
+    list-style: decimal;
+  }
+
+  .article section > ul:not(.timeline) > li,
+  .article section > ol > li {
+    margin-bottom: 0.5rem;
+    padding-left: 0.25rem;
+  }
+
+  .article abbr {
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  /* Literatura: předsazení řádků a zvýraznění citace po kliknutí z textu */
+  .references p {
+    padding-left: 2rem;
+    text-indent: -2rem;
+    border-radius: var(--radius-box);
+    transition: background-color 0.3s;
+  }
+
+  .references p:target {
+    background-color: color-mix(in oklab, var(--color-primary) 12%, transparent);
+  }
+}
+
+/* Časová osa: na mobilu všechny položky na jedné straně.
+   CDN verze daisyUI neobsahuje variantu max-md:timeline-compact, proto stejná pravidla zde. */
+@media (max-width: 47.99rem) {
+  .timeline-mobile-compact > li {
+    --timeline-col-start: 0;
+  }
+
+  .timeline-mobile-compact .timeline-start {
+    grid-area: 1 / 3 / 4 / 4;
+    place-self: center flex-start;
+  }
+
+  .timeline-mobile-compact li:has(.timeline-start) .timeline-end {
+    grid-row-start: none;
+    grid-column-start: auto;
+  }
+}
+
+/* Odkazy na literaturu v textu */
+@layer base {
+  .article a.cite {
+    text-decoration-style: dotted;
+    text-underline-offset: 3px;
+  }
+}
