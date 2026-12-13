@@ -20,11 +20,11 @@ If the source is a Word file, convert it to Markdown first with the markitdown s
 2. Decide on the page structure (sections, headings, navigation). The target page will be a single HTML page, not a multi-page website.
 3. Build the HTML page using the daisyUI skill.
 4. Check the result (links, images, Czech diacritics).
-5. Save it into the `web/` folder. Copy any images into the `web/images/` folder.
+5. Save it into the `docs/` folder (GitHub Pages publishes from there). Copy any images into the `docs/images/` folder.
 
 ## Output
 
-- Single HTML page in the `web/` folder, with any images in the `web/images/` folder.
+- Single HTML page in the `docs/` folder (named so GitHub Pages can publish it), with any images in the `docs/images/` folder. Use only relative links (e.g. `images/x.png`), since the site is served from a subpath.
 - Literature - references, if any, should be included at the end of the page. Link to the literature section from the text as sources.
 - Use `style.css` files for additional styles
 - Use `script.js` files for additional scripts
