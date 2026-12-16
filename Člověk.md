@@ -86,7 +86,7 @@ Míra využívání mléka neobjasňuje selekci lépe než jiné hypotézy
 
 = mléko jako nezávadný zdroj tekutin
 
-LP by poskytlo velkou výhodu v suchých prostředích tím, že by poskytovalo dobrý zdroj nekontaminované tekutiny. Zatímco symptomy špatného trávení, by jedincům způsobovaly velké problémy či smrt (Cook, 1978; Cook & al-Torki, 1975, podle Leonardi et al., 2012)
+LP by poskytlo velkou výhodu v suchých prostředích tím, že by poskytovalo dobrý zdroj nekontaminované tekutiny. Zatímco symptomy špatného trávení, by jedincům způsobovaly velké problémy či smrt (Cook, 1978; Cook & al-Torki, 1975, podle Leonardi et al., 2012).
 
 #### Slabiny
 
@@ -132,7 +132,7 @@ Od doby neolitu se se rozšířila spotřeba mléka. V době hladomoru nebo vyš
 
 Dojnice se chovaly a kozy se domestikovaly již 9. tisíciletí let př. n. l., nejstarší důkazy o mlékárenství sahají do 7. tisíciletí př. n. l. do Anatolie. Postupně se mlékárenství a chov dojnic rozšiřovalo i do Britských ostrovů, na Balkán a do severní Evropy.
 
-Starověké údaje o DNA (aDNA) naznačují, že většina raně neolitičtí lidé byli laktázově non-perzistentní a že LP dosahovaly znatelných frekvencí pouze v době bronzové a železná.
+Starověké údaje o DNA (aDNA) naznačují, že většina lidí raného neolitu byli laktázově non-perzistentní a že LP dosahovaly znatelných frekvencí pouze v době bronzové a železné.
 
 Taková trajektorie frekvence alel ukazuje na silnou selekci upřednostňující LP a je v souladu se selekcí začínající v období raného neolitu.
 
