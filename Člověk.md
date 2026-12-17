@@ -48,7 +48,7 @@ Obrázek 3: Bílý jogurt bez laktózy krémový Hollandia
 
 ### Závěr pozorování
 
-Pořadí obsahu laktózy jsem odhadla správně; mléko polotučné – eidam – bezlaktózový jogurt. Polotučné mléko obsahuje 94krát více laktózy než sýr, obsah sýra a bezlaktózového jogurtu je velmi podobný. Podíl laktózy u sýra klesá při výrově nikoliv kvašením. Laktóza u bezlaktózových jogurtů se štěpí ještě uměle, samotné bakterie na tak nízký podíl nestačí (Andrlová, 2021). Velkou výhodou řady sýrů a kvašených výrobků je, že je mohou konzumovat i lidé s laktózovou intolerancí – ranní zemědělci mohli konzumovat tyto výrobky před LP.
+Pořadí obsahu laktózy jsem odhadla správně; mléko polotučné – eidam – bezlaktózový jogurt. Polotučné mléko obsahuje 94krát více laktózy než sýr, obsah sýra a bezlaktózového jogurtu je velmi podobný. Podíl laktózy u sýra klesá při výrově nikoliv kvašením. Laktóza u bezlaktózových jogurtů se štěpí ještě uměle, samotné bakterie na tak nízký podíl nestačí (Andrlová, 2021). Velkou výhodou řady sýrů a kvašených výrobků je, že je mohou konzumovat i lidé s laktózovou intolerancí – raní zemědělci mohli konzumovat tyto výrobky před LP.
 
 ## Evoluční mechanismy
 
@@ -102,7 +102,7 @@ Hypotézy se nevylučují, dají se propojit a mají společné předpoklady. Dl
 
 ### Metodologie
 
-Odebraly se vzorky DNA lidem v určitých provinciích v Tanzanii, Keni, a Súdánu. Ti vypili 50 g laktózy ve 250 ml vody. Po 20, 40 a 60 min se měřila hladina glukózy (vzestup větší než 1,7 mM = LP, 1,1-1,7 mM = střední perzistence (LIP), néně než 1,1 mM = LNP). Dále se provedla Sekvenční analýza SNP genotypizace, asociační testy, metaanalýza výsledků asociačních testů, jednofaktorová ANOVA, plochy homozygotnosti, výpočet iHS skóre a odhad intenzity výběru a stáří (Tishkoff et al., 2007, s. 38-39).
+Odebraly se vzorky DNA lidem v určitých provinciích v Tanzanii, Keni, a Súdánu. Ti vypili 50 g laktózy ve 250 ml vody. Po 20, 40 a 60 min se měřila hladina glukózy (vzestup větší než 1,7 mM = LP, 1,1-1,7 mM = střední perzistence (LIP), néně než 1,1 mM = LNP). Dále se provedla sekvenční analýza SNP genotypizace, asociační testy, metaanalýza výsledků asociačních testů, jednofaktorová ANOVA, plochy homozygotnosti, výpočet iHS skóre a odhad intenzity výběru a stáří (Tishkoff et al., 2007, s. 38-39).
 
 ### Výsledky
 
@@ -112,7 +112,7 @@ V důsledku silného selektivního tlaku došlo k výrazné konvergentní evoluc
 
 Graf 1: Mapa proporcí fenotypu a genotypu pro každou skupinu populace ze studie
 
-Koláčové grafy jsou v přibližné zeměpisné poloze vybraných jedinců a představující podíl každého fenotypu podle zeměpisné oblasti. Fenotypy byly srovnány pomocí LTT testu podle vzestupu glukózy v krvi po strávení 50 g laktózy (Tishkoff et al., 2007).
+Koláčové grafy jsou v přibližné zeměpisné poloze vybraných jedinců a představující podíl každého fenotypu podle zeměpisné oblasti. Fenotypy byly srovnány pomocí LTT testu podle vzestupu glukózy v krvi po strávení 50 g laktózy (Tishkoff et al., 2007, s. 33).
 
 - Podíl genotypů sloučenin pro G/C-13907, T/G-13915 a C/G-14010 v každé oblasti
 - LP =laktázová perzistence
@@ -130,7 +130,7 @@ Koláčové grafy jsou v přibližné zeměpisné poloze vybraných jedinců a p
 
 Od doby neolitu se se rozšířila spotřeba mléka. V době hladomoru nebo vyšší expozici patogenů byla konzumace mléka nevýhodné pro jedince bez LP.
 
-Dojnice se chovaly a kozy se domestikovaly již v 9. tisíciletí let př. n. l., nejstarší důkazy o mlékárenství sahají do 7. tisíciletí př. n. l. do Anatolie. Postupně se mlékárenství a chov dojnic rozšiřoval i do Britských ostrovů, na Balkán a do severní Evropy.
+Dojnice se chovaly a kozy se domestikovaly již v 9. tisíciletí př. n. l., nejstarší důkazy o mlékárenství sahají do 7. tisíciletí př. n. l. do Anatolie. Postupně se mlékárenství a chov dojnic rozšiřoval i do Britských ostrovů, na Balkán a do severní Evropy.
 
 Starověké údaje o DNA (aDNA) naznačují, že většina lidí raného neolitu byli laktázově non-perzistentní a že LP dosahovaly znatelných frekvencí pouze v době bronzové a železné.
 
@@ -157,7 +157,7 @@ Dle historických pramenů pila mléko jen bohatá elita. Tím se zesílil přir
 
 - LP je znak, který vznikl několika mutacemi
 - Na LP měla významný podíl selekce, genový tok, mutace, genetický drift a přirozený výběr
-- Souvislost mezi chovem hospodářských zvířat, lékárenství a LP trvala tisíce let
+- Souvislost mezi chovem hospodářských zvířat, mlékárenství a LP trvala tisíce let
 - Míra konzumace mléka neprokazuje vliv evolučních mechanismů na LP
 - Kvašené výrobky mohou konzumovat i lidé s laktózovou intolerancí
 
