@@ -106,7 +106,7 @@ Odebraly se vzorky DNA lidem v určitých provinciích v Tanzanii, Keni, a Súd�
 
 ### Výsledky
 
-V důsledku silného selektivního tlaku došlo k výrazné konvergentní evoluci. Selektivní tlak vyplývá z sdílených kulturních rysů – domestikace zvířat a konzumace mléka dospělých (Tishkoff et al., 2007, s. 31).
+V důsledku silného selektivního tlaku došlo k výrazné konvergentní evoluci. Selektivní tlak vyplývá ze sdílených kulturních rysů – domestikace zvířat a konzumace mléka dospělých (Tishkoff et al., 2007, s. 31).
 
 ![](images/graf-1-mapa-fenotypu.png)
 
@@ -124,13 +124,13 @@ Koláčové grafy jsou v přibližné zeměpisné poloze vybraných jedinců a p
 1. Kvůli způsobu, jakým byly zjištěny SNP, se alelové frekvenční spektrum odchyluje od očekávání pro data sekvence DNA. Pozorovaná data se navíc liší v hustotě SNP.
 2. LTT test je méně spolehlivý než stanovení aktivity enzymu laktázy přímo střevní biopsií s mírou falešně negativních výsledků až o 23–30 %.
 3. Přestože existují přesnější testy, nebyly ve vzdálených lokalitách Afriky proveditelné.
-4. Nebylo možné zajistit, aby účastníci před podáním testu nejedli alespoň 8 hodin, jak je doporučeno v klinických podmínkách, ačkoli většina účastníků uvedla, že nejedli alespoň několik hodin před testováním. (Tishkoff et al., 2007, s. 39)
+4. Nebylo možné zajistit, aby účastníci před podáním testu nejedli alespoň 8 hodin, jak je doporučeno v klinických podmínkách, ačkoli většina účastníků uvedla, že nejedli alespoň několik hodin před testováním (Tishkoff et al., 2007, s. 39).
 
 ## Propojení s evolucí člověka
 
 Od doby neolitu se se rozšířila spotřeba mléka. V době hladomoru nebo vyšší expozici patogenů byla konzumace mléka nevýhodné pro jedince bez LP.
 
-Dojnice se chovaly a kozy se domestikovaly již 9. tisíciletí let př. n. l., nejstarší důkazy o mlékárenství sahají do 7. tisíciletí př. n. l. do Anatolie. Postupně se mlékárenství a chov dojnic rozšiřovalo i do Britských ostrovů, na Balkán a do severní Evropy.
+Dojnice se chovaly a kozy se domestikovaly již v 9. tisíciletí let př. n. l., nejstarší důkazy o mlékárenství sahají do 7. tisíciletí př. n. l. do Anatolie. Postupně se mlékárenství a chov dojnic rozšiřoval i do Britských ostrovů, na Balkán a do severní Evropy.
 
 Starověké údaje o DNA (aDNA) naznačují, že většina lidí raného neolitu byli laktázově non-perzistentní a že LP dosahovaly znatelných frekvencí pouze v době bronzové a železné.
 
@@ -169,7 +169,7 @@ Dle historických pramenů pila mléko jen bohatá elita. Tím se zesílil přir
 
 ### Jak se změnila moje představa
 
-Moje původní představa byla, že se neolitická revoluce rozvíjela postupně, což bylo poněkud nepřesné, jelikož jsem zabývala konktrétně chovem zvířat produkující mléko, využíváním mléka a mléčných výrobků. Ale LP se postupně z Afriky a Asie rozšířila do Evropy. LP nesouvisí pouze s chovem hospodářských zvířat, ale i s prostředím, kde lidé žili (teplota, vlhkost, patogeny…). Další moje představa souvisela s kulturou a náboženstvím, na náboženství jsem v daných studiích nenarazila, ale souvislost s kulturou zde byla, jelikož mléko bylo výsadou elitní společnosti. Řekla bych, že se moje představa od závěrů příliš nelišila. Při zpracovávání úkolu jsem si uvědomila, jak jsou evoluční mechanismy složité a propojené.
+Moje původní představa byla, že se neolitická revoluce rozvíjela postupně, což bylo poněkud nepřesné, jelikož jsem se zabývala konktrétně chovem zvířat produkující mléko, využíváním mléka a mléčných výrobků. Ale LP se postupně z Afriky a Asie rozšířila do Evropy. LP nesouvisí pouze s chovem hospodářských zvířat, ale i s prostředím, kde lidé žili (teplota, vlhkost, patogeny…). Další moje představa souvisela s kulturou a náboženstvím, na náboženství jsem v daných studiích nenarazila, ale souvislost s kulturou zde byla, jelikož mléko bylo výsadou elitní společnosti. Řekla bych, že se moje představa od závěrů příliš nelišila. Při zpracovávání úkolu jsem si uvědomila, jak jsou evoluční mechanismy složité a propojené.
 
 ## Odpověď na evoluční otázku
 
